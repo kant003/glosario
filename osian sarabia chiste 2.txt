@@ -1,2 +1,32 @@
-— ¿Cuál es el colmo de un programador?
-— Tener problemas con el "Hello World!" 😅
+package uno;
+
+import java.util.Scanner;
+
+public class Dias {
+
+  
+    public static void main(String[] args) {
+
+        int t = 0;
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Introduce una cantidad de segundos: ");
+        t = scanner.nextInt();
+
+        int dias = ( (t/60)/60 / 24);                  // Segundos en un día
+        int resto = ( (t/60)/60 % 24);
+
+        int horas = resto / 3600;                   // Segundos en una hora
+        resto %= 3600;
+
+        int minutos = resto / 60;                   // Segundos en un minuto
+        int segundos = resto % 60;
+
+        System.out.println("Días: " + dias);
+        System.out.println("Horas: " + horas);
+        System.out.println("Minutos: " + minutos);
+        System.out.println("Segundos: " + segundos);
+
+        scanner.close();
+    }
+}
