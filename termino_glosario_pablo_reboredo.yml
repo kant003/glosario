@@ -1,0 +1,28 @@
+---
+title: 'Firewall'
+definition: 'Un firewall es la parte de un sistema o una red informática que está diseñada parabloquear el acceso no autorizado, permitiendo al mismo tiempo comunicaciones autorizadas.Pueden ser hardware o software, o una combinación de ambos.'
+date: '13-11-2025'
+active: true
+image: 'https://upload.wikimedia.org/wikipedia/commons/5/5b/Firewall.png?20071005151237'
+creator: 'Pablo Reboredo'
+category: 'seguridad'
+tags:
+    - 'red'
+    - 'ciberseguridad'
+    - 'protección'
+    - 'control de tráfico'
+synonyms:
+    - cortafuegos 
+    - barrera de seguridad de red
+    - filtro de red
+translation: 'Cortafuegos'
+phrase: 'Un firewall revisa el tráfico de la red para decidir qué conexiones permitir o bloquear.'
+difficulty: 'intermedio'
+status: 'estable'
+language: 'en'
+related:
+    - 'ciberseguridad'
+    - 'protección'
+    - 'control de trafico'
+source: 'https://es.wikipedia.org/wiki/Cortafuegos_(inform%C3%A1tica)'
+---
