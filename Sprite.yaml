@@ -1,0 +1,30 @@
+title: 'Sprite'
+date: '2025-11-17'
+active: true
+image: 'https://i.redd.it/9dr1tdkytzqe1.png'
+creator: 'Alejandro Sánchez Prieto'
+category: 'gráficos 2D'
+tags:
+  - 'gráficos 2D'
+  - 'entidad visual'
+  - 'motor de juego'
+  - 'animación'
+synonyms:
+  - 'imagen 2D'
+  - 'entidad gráfica'
+  - 'recurso visual'
+translation: 'Sprite'
+phrase: 'El sprite del personaje se actualiza según la animación activa (idle, correr, atacar).'
+difficulty: 'básico'
+status: 'estable'
+language: 'es'
+related:
+  - 'spritesheet'
+  - 'hitbox'
+  - 'animación por frames'
+  - 'renderizado'
+  - 'colisión'
+definition: >
+  Un sprite es una imagen o conjunto de imágenes 2D que representan visualmente una entidad dentro de un entorno gráfico, como un personaje, objeto o efecto. Se utiliza en motores de juego para renderizar elementos en pantalla, y puede estar compuesto por múltiples frames que permiten animaciones. Los sprites suelen organizarse en hojas (spritesheets) y se gestionan mediante coordenadas, capas y eventos de juego.
+source: 'https://es.wikipedia.org/wiki/Sprite_(inform%C3%A1tica)'
+
