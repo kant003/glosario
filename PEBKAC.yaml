@@ -1,0 +1,28 @@
+---
+title: 'PEBKAC'
+date: '2025-11-17'
+active: true
+image: 'https://i.etsystatic.com/30277267/r/il/300f14/4375582182/il_fullxfull.4375582182_m6z6.jpg'
+creator: 'Carla Cruz'
+category: 'humor informático'
+tags:
+    - 'error de usuario'
+    - 'informatica'
+    - 'soporte tecnico'
+    - 'humor'
+synonyms:
+    - fallo humano
+    - error entre teclado y silla
+    - problema de usuario
+translation: 'PEBKAC (Problem Exists Between Keyboard And Chair)'
+phrase: 'El sistema funciona bien, el problema es PEBKAC.'
+difficulty: 'intermedio'
+status: 'estable'
+language: 'en'
+related:
+    - 'RTFM'
+    - 'idiota error'
+    - 'loser'
+source: 'https://en.wikipedia.org/wiki/User_error'
+---
+PEBKAC es un acrónimo humorístico en informática que significa "Problem Exists Between Keyboard And Chair", es decir, el problema está entre el teclado y la silla. Se usa para referirse a errores causados por el propio usuario, no por el sistema, el hardware ni el software.
