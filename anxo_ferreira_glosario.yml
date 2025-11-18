@@ -1,0 +1,28 @@
+---
+title: 'Firmware'
+date: '2025-11-17'
+active: true
+image: 'https://cdn.masmovil.es/embed/6fb0d20401fe60925a5504c3970cdf46f11696933770/firmware.jpg?imagick=1&size=1000'
+creator: 'Anxo Ferreira'
+category: 'informática'
+tags:
+    - 'hardware'
+    - 'software'
+    - 'sistemas'
+    - 'dispositivos'
+synonyms:
+    - 'microprograma'
+    - 'software'
+    - 'firmware interno'
+translation: 'firmware'
+phrase: 'Asegúrate de actualizar el firmware de tu router para mejorar su seguridad y rendimiento.'
+difficulty: 'básico'
+status: 'estable'
+language: 'es'
+related:
+    - 'hardware'
+    - 'sistema operativo'
+    - 'actualización'
+source: 'https://es.wikipedia.org/wiki/Firmware'
+---
+El firmware es un tipo de software especializado integrado directamente en los componentes electrónicos de un dispositivo. Su función principal es controlar el funcionamiento básico del hardware y permitir que este interactúe con otros sistemas o con el sistema operativo. Se almacena en memorias no volátiles, como ROM, EEPROM o memoria flash, lo que garantiza que permanezca disponible incluso cuando el dispositivo está apagado. Aunque suele pasar desapercibido para el usuario, es esencial para el arranque, control y estabilidad de equipos como routers, impresoras, teléfonos móviles, cámaras, consolas o electrodomésticos inteligentes. El firmware puede actualizarse para corregir fallos, mejorar el rendimiento o añadir nuevas funciones.
