@@ -1,0 +1,15 @@
+{
+  "microprocesador": {
+    "arquitectura": "64",
+    "frecuencia_MHz": "1000",
+    "tipo": "Intel Core i3 "
+  },
+  "memoria": {
+    "cantidad_GB": 6,
+    "tipo_DDR": "DDR3"
+  },
+  "disco_duro": {
+    "capacidad_GB": 112,
+    "tipo": "Kinsgton SA400S37120G"
+  }
+}

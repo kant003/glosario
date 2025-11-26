@@ -1,0 +1,15 @@
+<persona nombre="ana" apellidos="Roman" edad="26"/>
+    <hijos>1</hijos>
+    <nombre_pareja></nombre_pareja>
+    <hobbies>
+    <hobbie> nadar </hobbie>
+    <hobbie> saltar </hobbie>
+    <hobbie> hablar </hobbie>
+    </hobbies>
+    <persona>
+    <calle>Hispanidad 33</calle>
+    <cp>36205</cp>
+    <pais>España</pais>
+    <es_empresa>false<7es-empresa>
+</direccion>
+</persona>
